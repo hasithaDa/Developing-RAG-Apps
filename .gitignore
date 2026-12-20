@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+/dist
 /.pnp
 .pnp.*
 .yarn/*
@@ -12,6 +13,7 @@
 
 # testing
 /coverage
+/data/uploads
 
 # next.js
 /.next/
@@ -46,3 +48,6 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+# data
+/data
